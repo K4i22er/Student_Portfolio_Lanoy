@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #e5e7eb;
+  color: #111827;
+  font-family: "Calibri", "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+  padding: 2rem 1rem;
+}
+
+/* Paper-like document layout */
+.document-page {
+  background-color: #ffffff;
+  max-width: 816px; /* Standard 8.5in letter width at 96dpi */
+  margin: 0 auto;
+  padding: 3.5rem 4rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid #d1d5db;
+}
+
+.doc-header {
+  margin-bottom: 1.75rem;
+}
+
+.student-info {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.activity-title {
+  font-size: 1.05rem;
+  margin-top: 0.15rem;
+}
+
+.doc-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.doc-figure {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.doc-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid #d1d5db;
+}
+
+.mobile-figure img {
+  max-width: 340px;
+}
+
+figcaption {
+  margin-top: 0.55rem;
+  font-size: 0.9rem;
+  color: #4b5563;
+  text-align: center;
+}
+
+code {
+  font-family: Consolas, "Courier New", monospace;
+  background-color: #f3f4f6;
+  padding: 0.1rem 0.3rem;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+@media (max-width: 640px) {
+  .document-page {
+    padding: 2rem 1.25rem;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff;
+    padding: 0;
+  }
+
+  .document-page {
+    box-shadow: none;
+    border: none;
+    padding: 0.5in;
+    max-width: 100%;
+  }
+}
+
+/* Back to portfolio */
+.back-link {
+  display: inline-block;
+  margin: 0 0 1.25rem;
+  padding: 0.4rem 0.9rem;
+  background-color: #1f3a68;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  border-radius: 4px;
+}
+.back-link:hover { background-color: #2b4c86; }
+.back-link.bottom { margin: 2rem 0 0; }
+
+@media print {
+  .back-link { display: none; }
+}

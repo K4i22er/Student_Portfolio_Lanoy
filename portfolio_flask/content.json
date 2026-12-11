@@ -1,0 +1,74 @@
+{
+  "home": {
+    "name": "Kai",
+    "subtitle": "BSIT 3rd Year student",
+    "about": "I am a BSIT 3rd Year student interested in web development and system administration. This portfolio presents my work and my contributions to each project.",
+    "goals": "My goal is to finish college and become a successful web developer or system administrator. I want to learn more about web development, and system administration to improve my knowledge."
+  },
+  "skills": [
+    {
+      "id": "de15076f6a564ed5a7c1ff10fa2478db",
+      "name": "HTML",
+      "description": "Built the structure of my portfolio website and my F1 project."
+    },
+    {
+      "id": "00e7732deecc4722b94b4f1a2ab7c1e7",
+      "name": " CSS",
+      "description": "Styled the layout for my portfolio website and my F1 project."
+    },
+    {
+      "id": "2821794f3aaf4188bf897809c47ab93d",
+      "name": "VS Code",
+      "description": "Where I code my projects."
+    }
+  ],
+  "projects": [
+    {
+      "id": "389247d5a4f04e9dbc21f5dc558d8aa5",
+      "title": "Act2. HelloMobileApplication",
+      "purpose": "This lab activity shows that I set up a React Native and Expo project and ran the Metro bundler, styled a basic card layout, and successfully displayed the app on a mobile screen.",
+      "tools": "VS Code, Expo go",
+      "contribution": "I followed the instructions of sir Kem in order to do this lab activity.",
+      "evidence": "/static/projects/react-native-lab1/index.html",
+      "image": "/static/projects/react-native-lab1/images/pic1.png"
+    },
+    {
+      "id": "ccef11f1d73641589dd25cbcf082c8e8",
+      "title": "Mini POS System",
+      "purpose": "This system is meant to showcase screens for cart checkout, receipt generation, product management, and sales history tracking.",
+      "tools": "Visual Studio",
+      "contribution": "I did Form 1, helped make the flowchart, and assisted with the Canva designs.",
+      "evidence": "/static/projects/mini-pos/index.html",
+      "image": "/static/projects/mini-pos/images/pos-dashboard.png"
+    },
+    {
+      "title": "Someday",
+      "purpose": "as",
+      "tools": "as",
+      "contribution": "as",
+      "evidence": "https://someday-brews.pages.dev/",
+      "image": "",
+      "id": "668ed1a52b4f4896adb7e2e725333092"
+    }
+  ],
+  "contact": [
+    {
+      "id": "48591c80410247fc9465860585ef4e89",
+      "label": "GitHub",
+      "text": "github.com/K4i22er",
+      "url": "https://github.com/K4i22er"
+    },
+    {
+      "id": "b16a770506ed46439e3ad32801cb5a4a",
+      "label": "Email",
+      "text": "ljimkaisser@gmail.com",
+      "url": "mailto:ljimkaisser@gmail.com"
+    },
+    {
+      "id": "3e3ee5e465df4bc0ae0495b3dc907609",
+      "label": "Teams",
+      "text": "teams.microsoft/",
+      "url": "https://teams.cloud.microsoft/"
+    }
+  ]
+}
